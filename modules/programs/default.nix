@@ -34,6 +34,7 @@
           xivlauncher
           inkscape
           speedcrunch
+          libresprite
 
           #libre and spellchecker
           libreoffice-qt
