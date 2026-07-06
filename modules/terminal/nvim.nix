@@ -93,10 +93,8 @@ _: {
               enable = true;
               format.enable = true;
             };
-            typescript = {
-              enable = true;
-              extraDiagnostics.enable = true;
-            };
+            typescript.enable = true;
+            tsx.enable = true;
           };
         };
       };
