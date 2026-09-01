@@ -1,7 +1,7 @@
 _: {
   flake.homeModules.nvim = {pkgs, ...}: {
     programs.nvf = {
-      enable = true;
+      enable = false;
       settings = {
         vim = {
           # Stylix Is currently overriding, I've left these here in case I want to apply overrides

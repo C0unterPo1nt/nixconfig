@@ -38,6 +38,16 @@
       tmux
       nvtopPackages.full
 
+      #nvim and deps
+      neovim
+      fd
+      gnumake
+      python312
+      lua5_1
+      lua51Packages.luarocks
+      lua-language-server
+      nil # Nix Language Server
+
       # pretty stuff
       pipes # Screensaver
       cmatrix # Screensaver
