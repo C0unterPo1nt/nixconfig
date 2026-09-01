@@ -33,6 +33,7 @@
         wayland-utils # Wayland utilities
         grim # screenshots
         slurp # screen selection
+        wf-recorder #screen recorder
       ];
 
       wayland.windowManager.hyprland = {
@@ -85,6 +86,7 @@
             "$mainmod, Q, killactive" # close window
             "$secondmod, Q, exec, hyprlock" # lock screen
             "$mainmod, S, exec, grim -g \"$(slurp)\" - | swappy -f -" # screenshot
+            "$mainmod, R, exec, wf-recorder -g \"$(slurp)\"" # screen record
             "$mainmod, G, exec, [monitor 1] discord" # GAMERMODE
             "$mainmod, G, exec, [monitor 0] steam" # GAMERMODE
 
