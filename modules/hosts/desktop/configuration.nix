@@ -11,7 +11,7 @@
 
     networking = {
       hostName = "nixos";
-      nameservers = ["10.0.0.21"];
+      nameservers = ["192.168.0.130"];
       dhcpcd.extraConfig = "nohook resolv.conf";
       #firewall.allowedTCPPorts = [ ... ];
       firewall.allowedUDPPorts = [5353 31382];

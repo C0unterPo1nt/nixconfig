@@ -34,7 +34,7 @@
     # phoenixmedia nas mount
     fileSystems = {
       "/mnt/phoenixmedia" = {
-        device = "10.0.0.21:/";
+        device = "192.168.0.130:/";
         fsType = "nfs";
         options = ["x-systemd.automount" "nfsvers=4.2" "noauto"];
       };
