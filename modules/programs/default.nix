@@ -35,6 +35,7 @@
           inkscape
           speedcrunch
           libresprite
+	  rnote
 
           #libre and spellchecker
           libreoffice-qt
