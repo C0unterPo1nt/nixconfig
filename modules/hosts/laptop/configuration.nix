@@ -29,7 +29,7 @@
     # https://github.com/NixOS/nixpkgs/pull/297434#issuecomment-2348783988
     systemd.services.display-manager.environment.XDG_CURRENT_DESKTOP = "X-NIXOS-SYSTEMD-AWARE";
 
-    environment.sessionVariables.NIXOS_OZONE_WL = "1";
+    environment.sessionVariables.QT_AUTO_SCREEN_SCALE_FACTOR = "true";
 
     # phoenixmedia nas mount
     fileSystems = {
