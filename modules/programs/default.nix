@@ -56,6 +56,7 @@
         git.enable = true;
         element-desktop.enable = true;
         bluetuith.enable = true;
+	programs.adb.enable = true;
       };
     };
 }

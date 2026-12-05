@@ -42,7 +42,7 @@
     users.users.phoenix = {
       isNormalUser = true;
       description = "Lucina Farrell";
-      extraGroups = ["networkmanager" "wheel" "dialout" "video"];
+      extraGroups = ["networkmanager" "wheel" "dialout" "video" "adbusers" "kvm"];
       shell = pkgs.zsh;
     };
     programs.zsh.enable = true;
